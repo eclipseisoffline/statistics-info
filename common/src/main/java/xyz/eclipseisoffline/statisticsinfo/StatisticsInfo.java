@@ -48,11 +48,11 @@ public abstract class StatisticsInfo {
     );
 
     public void initialize() {
-        registerCommands((dispatcher, buildContext) -> {
+        registerCommands((dispatcher, _) -> {
             dispatcher.register(Commands.literal("stats")
                     .then(Commands.literal("get")
                             .requires(CommonPermissions.require(StatisticsInfoPermissions.STATISTICS_GET, PermissionLevel.GAMEMASTERS))
-                            .then(StatTypeArgument.statType("type", buildContext)
+                            .then(StatTypeArgument.statType("type")
                                     .then(StatKeyArgument.statKey("key", context -> StatTypeArgument.getStatType(context, "type").value())
                                             .then(Commands.argument("target", EntityArgument.player())
                                                     .requires(CommonPermissions.require(StatisticsInfoPermissions.STATISTICS_GET_OTHER, PermissionLevel.GAMEMASTERS))
@@ -64,7 +64,7 @@ public abstract class StatisticsInfo {
                     )
                     .then(Commands.literal("top")
                             .requires(CommonPermissions.require(StatisticsInfoPermissions.STATISTICS_LEADERBOARD, PermissionLevel.GAMEMASTERS))
-                            .then(StatTypeArgument.statType("type", buildContext)
+                            .then(StatTypeArgument.statType("type")
                                     .then(StatKeyArgument.statKey("key", context -> StatTypeArgument.getStatType(context, "type").value())
                                             .executes(context -> {
                                                 StatType<?> type = StatTypeArgument.getStatType(context, "type").value();

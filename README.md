@@ -28,7 +28,8 @@ For support and/or any questions you may have, feel free to join [my discord](ht
 
 | Minecraft Version | Status        |
 |-------------------|---------------|
-| 26.2.x            | ✅ Current     |
+| 26.4.x            | ✅ Current     |
+| 26.2.x            | ✔️ Available  |
 | 26.1.x            | ✔️ Available  |
 
 I try to keep support up for the latest drop of Minecraft. Updates to newer Minecraft
