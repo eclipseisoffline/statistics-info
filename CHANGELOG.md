@@ -1,1 +1,1 @@
-- Update to 26.4.
+- Fix: "safe mode" error upon joining any world.
