@@ -1,1 +1,1 @@
-- Fix: "safe mode" error upon joining any world.
+- Fix: "invalid argument" error when running commands and using permissions.
